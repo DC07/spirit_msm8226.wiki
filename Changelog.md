@@ -1,6 +1,17 @@
 **Welcome to the Spirit.Kernel Changelog!**
 
 Get [Spirit](http://forum.xda-developers.com/moto-g-2014/development/kernel-spirit-kernel-titan-t3056091) 
+
+===========
+r12
+===========
+* Patched 3.4.106 mainline kernel (thanks to Flashhh)
+* Allow CPU-supported unaligned accesses
+* Enable UNALIGNED_ACCESS
+* enable ARCH_POWER
+* lower swappiness
+* vfp: remove double entries
+
 ==========
 r11
 ==========
