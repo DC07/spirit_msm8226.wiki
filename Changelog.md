@@ -5,14 +5,14 @@ Get [Spirit](http://forum.xda-developers.com/moto-g-2014/development/kernel-spir
 =========
 r13
 =========
-Compiled using GCC 5.0
-Patched to 3.4.107
-Increase battery level check interval
-writeback: increase bdi_min_ratio to 5
-block: cfq: merge tweaked tunables.
-Introduce new relation for freq selection
-Wait just 1 second for other CPU to halt
-net: combat buffer bloat
+* Compiled using GCC 5.0
+* Patched to 3.4.107
+* Increase battery level check interval
+* writeback: increase bdi_min_ratio to 5
+* block: cfq: merge tweaked tunables.
+* Introduce new relation for freq selection
+* Wait just 1 second for other CPU to halt
+* net: combat buffer bloat
 
 ===========
 r12
